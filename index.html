@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Well-Wishers Reviews</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #333;
+        }
+
+        /* Main Section */
+        .reviews-section {
+            width: 100%;
+            padding: 80px 5%;
+            overflow: hidden;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 600;
+            margin-bottom: 55px;
+            color: #333;
+        }
+
+        /* Carousel */
+        .reviews-container {
+            max-width: 1100px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .reviews-track {
+            display: flex;
+            gap: 30px;
+            transition: transform 0.6s ease;
+        }
+
+        /* Review Card */
+        .review-card {
+            flex: 0 0 calc((100% - 60px) / 3);
+            min-width: 0;
+            background: #f5f5f5;
+            border: 1px solid #bdbdbd;
+            border-radius: 11px;
+            padding: 20px;
+            position: relative;
+        }
+
+        /* Profile */
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .profile-image {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: #d9e7eb;
+            flex-shrink: 0;
+        }
+
+        .reviewer-info h3 {
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .reviewer-info span {
+            font-size: 10px;
+            color: #777;
+        }
+
+        /* Quote Icon */
+        .quote-icon {
+            position: absolute;
+            top: 18px;
+            right: 18px;
+            font-size: 48px;
+            font-weight: bold;
+            line-height: 1;
+            color: #444;
+        }
+
+        /* Review Text */
+        .review-text {
+            font-size: 14px;
+            line-height: 1.65;
+            color: #555;
+        }
+
+        /* Navigation Buttons */
+        .carousel-controls {
+            max-width: 1100px;
+            margin: 35px auto 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .arrow-btn {
+            width: 43px;
+            height: 43px;
+            border-radius: 50%;
+            border: 1.5px solid #444;
+            background: #fff;
+            color: #444;
+            font-size: 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: 0.3s ease;
+        }
+
+        .arrow-btn:hover {
+            background: #444;
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .review-card {
+                flex: 0 0 calc((100% - 30px) / 2);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .reviews-section {
+                padding: 60px 6%;
+            }
+
+            .section-title {
+                font-size: 27px;
+                margin-bottom: 35px;
+            }
+
+            .review-card {
+                flex: 0 0 100%;
+            }
+
+            .review-text {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="reviews-section">
+
+        <h1 class="section-title">
+            What Our Well-Wishers Say
+        </h1>
+
+        <div class="reviews-container">
+            <div class="reviews-track" id="reviewsTrack">
+
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <!-- Replace with your image -->
+                        <img src="images/person1.jpg"
+                             alt="Reviewer"
+                             class="profile-image">
+
+                        <div class="reviewer-info">
+                            <h3>MD.Ashraful Islam Tusher</h3>
+                            
+                        </div>
+                    </div>
+
+                    <div class="quote-icon">”</div>
+
+                    <p class="review-text">
+                        Ali's professionalism and dedication led our
+                        software project to success, delivering
+                        high-quality results on time and within budget.
+                        His expertise and reliability make him our
+                        top choice for any future collaboration.
+                    </p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/person2.jpg"
+                             alt="Reviewer"
+                             class="profile-image">
+
+                        <div class="reviewer-info">
+                            <h3>Shahrin Jahan Suchi</h3>
+                           
+                        </div>
+                    </div>
+
+                    <div class="quote-icon">”</div>
+
+                    <p class="review-text">
+                        Working with the team was an excellent
+                        experience. Their creativity, commitment
+                        and attention to detail made everything
+                        smooth and successful. Highly recommended!
+                    </p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/person3.jpg"
+                             alt="Reviewer"
+                             class="profile-image">
+
+                        <div class="reviewer-info">
+                            <h3>Kaniz Fatima</h3>
+                            
+                        </div>
+                    </div>
+
+                    <div class="quote-icon">”</div>
+
+                    <p class="review-text">
+                        A truly wonderful experience from beginning
+                        to end. The dedication, communication and
+                        quality of work exceeded my expectations.
+                        I would definitely recommend their services.
+                    </p>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/person4.jpg"
+                             alt="Reviewer"
+                             class="profile-image">
+
+                        <div class="reviewer-info">
+                            <h3>MD. Asif Al Mayeen</h3>
+                            
+                        </div>
+                    </div>
+
+                    <div class="quote-icon">”</div>
+
+                    <p class="review-text">
+                        The entire journey was smooth and enjoyable.
+                        Their passion and dedication really stand
+                        out. I appreciate the effort and would love
+                        to work together again in the future.
+                    </p>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="images/person5.jpg"
+                             alt="Reviewer"
+                             class="profile-image">
+
+                        <div class="reviewer-info">
+                            <h3>MD. Arafat Islam Himel</h3>
+                            
+                        </div>
+                    </div>
+
+                    <div class="quote-icon">”</div>
+
+                    <p class="review-text">
+                        Impressive work and great professionalism.
+                        Everything was handled with care and
+                        delivered as promised. It was a pleasure
+                        working with such a dedicated team.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="carousel-controls">
+
+            <button class="arrow-btn" id="prevBtn"
+                    aria-label="Previous review">
+                &#8592;
+            </button>
+
+            <button class="arrow-btn" id="nextBtn"
+                    aria-label="Next review">
+                &#8594;
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script>
+        const track = document.getElementById("reviewsTrack");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        let currentIndex = 0;
+        let autoSlide;
+
+        let originalCards = Array.from(track.children);
+        const totalCards = originalCards.length;
+
+        function getVisibleCards() {
+            if (window.innerWidth <= 600) return 1;
+            if (window.innerWidth <= 900) return 2;
+            return 3;
+        }
+
+        let visibleCards = getVisibleCards();
+
+        function setupCarousel() {
+            // Remove old clones
+            track.innerHTML = "";
+
+            visibleCards = getVisibleCards();
+
+            originalCards.forEach(card => {
+                track.appendChild(card);
+            });
+
+            // Clone cards for infinite scrolling
+            for (let i = 0; i < visibleCards; i++) {
+                track.insertBefore(
+                    originalCards[totalCards - 1 - i].cloneNode(true),
+                    track.firstChild
+                );
+
+                track.appendChild(
+                    originalCards[i].cloneNode(true)
+                );
+            }
+
+            currentIndex = visibleCards;
+
+            updateCarousel(false);
+        }
+
+        function updateCarousel(animate = true) {
+            const card = track.children[0];
+            const gap = 30;
+
+            const cardWidth = card.offsetWidth;
+
+            track.style.transition = animate
+                ? "transform 0.6s ease"
+                : "none";
+
+            track.style.transform =
+                `translateX(-${currentIndex * (cardWidth + gap)}px)`;
+        }
+
+        function nextSlide() {
+            currentIndex++;
+            updateCarousel();
+
+            if (currentIndex >= totalCards + visibleCards) {
+                setTimeout(() => {
+                    currentIndex = visibleCards;
+                    updateCarousel(false);
+                }, 600);
+            }
+        }
+
+        function prevSlide() {
+            currentIndex--;
+            updateCarousel();
+
+            if (currentIndex < visibleCards) {
+                setTimeout(() => {
+                    currentIndex = totalCards + visibleCards - 1;
+                    updateCarousel(false);
+                }, 600);
+            }
+        }
+
+        function startAutoSlide() {
+            stopAutoSlide();
+
+            autoSlide = setInterval(() => {
+                nextSlide();
+            }, 3500);
+        }
+
+        function stopAutoSlide() {
+            clearInterval(autoSlide);
+        }
+
+        nextBtn.addEventListener("click", () => {
+            nextSlide();
+            startAutoSlide();
+        });
+
+        prevBtn.addEventListener("click", () => {
+            prevSlide();
+            startAutoSlide();
+        });
+
+        // Pause autoplay when hovering
+        const container = document.querySelector(".reviews-section");
+
+        container.addEventListener("mouseenter", stopAutoSlide);
+        container.addEventListener("mouseleave", startAutoSlide);
+
+        // Recalculate on resize
+        window.addEventListener("resize", setupCarousel);
+
+        // Initialize
+        setupCarousel();
+        startAutoSlide();
+
+    </script>
+
+</body>
+</html>
